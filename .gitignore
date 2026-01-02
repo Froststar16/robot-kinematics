@@ -1,0 +1,20 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+.venv/
+venv/
+env/
+bin/
+lib/
+
+# IDEs
+.vscode/
+.idea/
+
+# Trajectory Outputs (optional - ignore if you want users to generate their own)
+*.mp4
+*.html
+*.gif
